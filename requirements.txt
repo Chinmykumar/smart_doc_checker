@@ -1,0 +1,10 @@
+Flask
+flask-cors
+pdfplumber
+PyMuPDF
+python-docx
+sentence-transformers
+torch
+nltk
+dateparser
+python-dateutil
